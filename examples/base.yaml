@@ -1,0 +1,18 @@
+# Shared defaults, merged underneath release.json5.
+fetch:
+  strategy: node-fetch
+  retries: 2
+  timeoutMs: 15000
+  headers:
+    User-Agent: fossabot-pack-test
+exec:
+  strategy: argv
+hooks:
+  postExtract: node --version
+vcs:
+  logOptions:
+    maxCount: 3
+# Remote include example (disabled: no network by default)
+# include:
+#   - from: https://example.com/shared.yaml
+#     format: yaml

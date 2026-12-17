@@ -1,0 +1,15 @@
+{
+  "name": "@fossabot-test/shared",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shared utilities for fossabot-pack (intentionally vulnerable test fixture)",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "dependencies": {
+    "glob-parent": "5.1.1",
+    "ip": "1.1.8"
+  }
+}

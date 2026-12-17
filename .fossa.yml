@@ -1,0 +1,5 @@
+version: 3
+
+project:
+  id: fossabot-team-test-node-cli-monorepo
+  name: fossabot-team-test-node-cli-monorepo

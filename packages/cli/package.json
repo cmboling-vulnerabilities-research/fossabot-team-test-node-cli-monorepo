@@ -1,0 +1,23 @@
+{
+  "name": "@fossabot-test/cli",
+  "version": "1.0.0",
+  "private": true,
+  "description": "fossabot-pack CLI: argument parsing and commands (intentionally vulnerable test fixture)",
+  "type": "module",
+  "main": "src/main.js",
+  "bin": {
+    "fossabot-pack": "bin/fossabot-pack.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fossabot-test/core": "1.0.0",
+    "@fossabot-test/plugins": "1.0.0",
+    "@fossabot-test/shared": "1.0.0",
+    "decode-uri-component": "0.2.0",
+    "minimist": "1.2.5",
+    "semver": "5.7.1",
+    "yargs-parser": "13.1.1"
+  }
+}

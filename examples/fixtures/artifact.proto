@@ -1,0 +1,10 @@
+syntax = "proto3";
+package fossabot.demo;
+
+option java_package = "com.example.fossabot.demo";
+
+message Artifact {
+  string name = 1;
+  string version = 2;
+  repeated string files = 3;
+}

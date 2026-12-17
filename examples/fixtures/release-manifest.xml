@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<release name="fossabot-demo" version="1.4.2">
+  <engines><node>&gt;=20</node></engines>
+  <artifact>bundle.tgz</artifact>
+</release>

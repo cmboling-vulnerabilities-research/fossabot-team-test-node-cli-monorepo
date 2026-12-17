@@ -1,0 +1,23 @@
+// Example release config for fossabot-pack. Run from the repo root:
+//   npm run cli -- pack --config examples/release.json5 --out out
+{
+  include: ['base.yaml', 'overrides.ini'],
+
+  requires: { packer: '>=1.0.0 <2.0.0' },
+
+  // Globs are reduced to their static base dirs with glob-parent.
+  inputs: ['examples/fixtures/*.tgz', 'examples/fixtures/**/*.{zip,xml,proto}'],
+
+  // Remote sources are off by default (no network). Example:
+  // sources: [{ url: 'https://example.com/artifact.tgz', strategy: 'undici' }],
+  sources: [],
+
+  release: {
+    version: '1.4.2',
+    bump: 'minor',
+    command: 'node --version',
+  },
+
+  // Nested $include nodes are resolved recursively.
+  notes: { $include: 'notes.yaml' },
+}

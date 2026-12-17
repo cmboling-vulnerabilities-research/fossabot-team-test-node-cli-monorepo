@@ -1,0 +1,22 @@
+{
+  "name": "@fossabot-test/plugins",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Archive / fetch / manifest / vcs / template / config plugins for fossabot-pack (intentionally vulnerable test fixture)",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "dependencies": {
+    "@fossabot-test/shared": "1.0.0",
+    "adm-zip": "0.5.1",
+    "follow-redirects": "1.15.4",
+    "node-fetch": "2.6.0",
+    "protobufjs": "6.11.2",
+    "simple-git": "3.15.0",
+    "tar": "6.1.0",
+    "undici": "5.28.2",
+    "xml2js": "0.4.23"
+  }
+}
