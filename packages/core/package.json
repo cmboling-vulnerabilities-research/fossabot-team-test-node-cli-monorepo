@@ -16,7 +16,7 @@
     "js-yaml": "3.13.0",
     "json5": "2.2.1",
     "semver": "7.3.7",
-    "set-value": "3.0.2",
+    "set-value": "3.0.3",
     "shell-quote": "1.7.2"
   }
 }
